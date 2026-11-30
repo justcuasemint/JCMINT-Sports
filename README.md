@@ -1,10 +1,10 @@
-# JCMINT | China sports partnerships & commercial development
+# JCMINT Sports | China sports partnerships & commercial development
 
-JCMINT (JCM International, LLC) is a Shanghai-based, bilingual sports commercial development business connecting international athletes and sports properties with Chinese companies. Its approach combines local relationship development, English–Mandarin communication and AI-assisted commercial research.
+JCMINT Sports (JCM International, LLC) is a Shanghai-based, bilingual sports commercial development business connecting international athletes and sports properties with Chinese companies. Its approach combines local relationship development, English–Mandarin communication and AI-assisted commercial research.
 
 中国体育商业合作｜国际运动员代言｜NBA中国市场开发
 
-JCMINT立足上海，为国际运动员、职业体育球队与中国企业提供跨境体育商业合作开发、本地化营销与品牌对接服务。
+JCMINT Sports立足上海，为国际运动员、职业体育球队与中国企业提供跨境体育商业合作开发、本地化营销与品牌对接服务。
 
 ## Portfolio
 
@@ -42,6 +42,7 @@ For athlete endorsements, sports sponsorship, China market entry or internationa
 商务合作请邮件联系 john@jcmint.com，注明公司、职位、合作目标、目标市场及预计时间。公开问题可通过GitHub Issues提出，请勿公开发布预算、个人联系方式或保密商业资料。
 
 ## Bilingual commercial resources
+- [International athlete partnerships for Chinese brands / 中国品牌出海与国际运动员合作](guides/athlete-partnerships-for-chinese-global-brands.md)
 - [Company profile / 公司简介](distribution/company-profile.md)
 - [NBA China tour planning / NBA球星中国行](guides/nba-china-tour.md)
 - [Formula 1 Asia partnerships / 亚洲F1商业合作](guides/formula-one-asia-partnerships.md)
